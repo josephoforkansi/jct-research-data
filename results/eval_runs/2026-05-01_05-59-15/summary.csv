@@ -1,0 +1,5 @@
+query,precision@5,ndcg@5,success_rate@1,avg_score
+safe file reading with error handling,1.0,1.0,1.0,0.726
+handle file not found exception,0.0,0.0,0.0,0.541
+read file safely with try except,1.0,1.0,1.0,0.708
+robust file reading function,0.4,0.553,1.0,0.589

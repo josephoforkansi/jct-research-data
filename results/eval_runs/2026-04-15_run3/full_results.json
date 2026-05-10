@@ -1,0 +1,286 @@
+[
+  {
+    "query": "safe file reading with error handling",
+    "metrics": {
+      "precision@5": 1.0,
+      "ndcg@5": 2.948,
+      "success_rate@1": 1.0,
+      "avg_score": 0.736
+    },
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.753,
+        "cos_score": 0.753,
+        "file": "file_handling_100_3.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.753,
+        "cos_score": 0.753,
+        "file": "file_handling_100_4.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.725,
+        "cos_score": 0.725,
+        "file": "file_handling_100_0.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 4,
+        "score": 0.725,
+        "cos_score": 0.725,
+        "file": "file_handling_100_1.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 5,
+        "score": 0.725,
+        "cos_score": 0.725,
+        "file": "file_handling_100_6.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "handle file not found exception",
+    "metrics": {
+      "precision@5": 0.0,
+      "ndcg@5": 0.0,
+      "success_rate@1": 0.0,
+      "avg_score": 0.541
+    },
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.545,
+        "cos_score": 0.545,
+        "file": "file_handling_25_1.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.545,
+        "cos_score": 0.545,
+        "file": "file_handling_25_4.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.545,
+        "cos_score": 0.545,
+        "file": "file_handling_25_7.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 4,
+        "score": 0.535,
+        "cos_score": 0.535,
+        "file": "file_handling_25_8.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 5,
+        "score": 0.533,
+        "cos_score": 0.533,
+        "file": "file_handling_50_0.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "read file safely with try except",
+    "metrics": {
+      "precision@5": 1.0,
+      "ndcg@5": 2.948,
+      "success_rate@1": 1.0,
+      "avg_score": 0.72
+    },
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.732,
+        "cos_score": 0.732,
+        "file": "file_handling_100_3.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.732,
+        "cos_score": 0.732,
+        "file": "file_handling_100_4.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.712,
+        "cos_score": 0.712,
+        "file": "file_handling_100_0.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 4,
+        "score": 0.712,
+        "cos_score": 0.712,
+        "file": "file_handling_100_1.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 5,
+        "score": 0.712,
+        "cos_score": 0.712,
+        "file": "file_handling_100_6.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      }
+    ]
+  },
+  {
+    "query": "robust file reading function",
+    "metrics": {
+      "precision@5": 0.4,
+      "ndcg@5": 1.631,
+      "success_rate@1": 1.0,
+      "avg_score": 0.586
+    },
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.599,
+        "cos_score": 0.599,
+        "file": "file_handling_100_3.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 2,
+        "score": 0.599,
+        "cos_score": 0.599,
+        "file": "file_handling_100_4.py",
+        "name": "safe_read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 3,
+        "score": 0.578,
+        "cos_score": 0.578,
+        "file": "file_handling_50_3.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 4,
+        "score": 0.578,
+        "cos_score": 0.578,
+        "file": "file_handling_50_5.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      },
+      {
+        "rank": 5,
+        "score": 0.578,
+        "cos_score": 0.578,
+        "file": "file_handling_50_7.py",
+        "name": "read_file",
+        "start_line": 1,
+        "concepts": [
+          "file_handling",
+          "error_handling"
+        ]
+      }
+    ]
+  }
+]

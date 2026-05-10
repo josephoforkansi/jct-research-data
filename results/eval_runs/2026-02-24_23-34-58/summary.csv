@@ -1,0 +1,5 @@
+query,top1_correct,top5_correct,top_score
+safe file reading with error handling,No,No,0.665
+read file safely and handle not found,No,No,0.651
+handle file not found exception,No,No,0.503
+open and read file with try except,No,No,0.648

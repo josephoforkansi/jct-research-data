@@ -1,0 +1,114 @@
+[
+  {
+    "query": "safe file reading with error handling",
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.665,
+        "file": "file_handling_100.py",
+        "name": "safe_read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 2,
+        "score": 0.553,
+        "file": "file_handling_50.py",
+        "name": "read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 3,
+        "score": 0.533,
+        "file": "file_handling_25.py",
+        "name": "read_file",
+        "start_line": 1
+      }
+    ],
+    "top1_correct": null,
+    "top5_correct": null
+  },
+  {
+    "query": "read file safely and handle not found",
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.651,
+        "file": "file_handling_50.py",
+        "name": "read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 2,
+        "score": 0.605,
+        "file": "file_handling_100.py",
+        "name": "safe_read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 3,
+        "score": 0.605,
+        "file": "file_handling_25.py",
+        "name": "read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 4,
+        "score": 0.558,
+        "file": "file_handling_0.py",
+        "name": "read_file",
+        "start_line": 1
+      }
+    ],
+    "top1_correct": null,
+    "top5_correct": null
+  },
+  {
+    "query": "handle file not found exception",
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.503,
+        "file": "file_handling_50.py",
+        "name": "read_file",
+        "start_line": 1
+      }
+    ],
+    "top1_correct": null,
+    "top5_correct": null
+  },
+  {
+    "query": "open and read file with try except",
+    "top_results": [
+      {
+        "rank": 1,
+        "score": 0.648,
+        "file": "file_handling_50.py",
+        "name": "read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 2,
+        "score": 0.573,
+        "file": "file_handling_25.py",
+        "name": "read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 3,
+        "score": 0.56,
+        "file": "file_handling_100.py",
+        "name": "safe_read_file",
+        "start_line": 1
+      },
+      {
+        "rank": 4,
+        "score": 0.508,
+        "file": "file_handling_0.py",
+        "name": "read_file",
+        "start_line": 1
+      }
+    ],
+    "top1_correct": null,
+    "top5_correct": null
+  }
+]
